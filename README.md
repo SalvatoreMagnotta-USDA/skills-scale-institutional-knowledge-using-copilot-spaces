@@ -1,16 +1,19 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management Docs
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+This repository captures OctoAcme's end-to-end project management process as a shared, versioned knowledge base. The process starts with initiative validation and stakeholder alignment, moves through planning of prioritized backlog items, acceptance criteria, milestones, dependencies, and risks, and then executes work iteratively through structured delivery workflows.
 
-Hey SalvatoreMagnotta-USDA!
+Delivery emphasizes clear ownership across project, product, engineering, QA, and stakeholders, with regular communication through standups, weekly syncs, demos, and escalation paths for blockers and incidents. Quality is built in through definition-of-done expectations, automated and manual testing, security scanning, and review/approval gates in the pull request workflow.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+Releases follow standardized pre-release checks, deployment and post-deploy verification steps, and rollback guidance to reduce operational risk. Retrospectives and continuous improvement practices turn lessons learned into tracked action items so teams can improve process quality over time.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## Process documentation
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/SalvatoreMagnotta-USDA/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+- [Project Management Overview](docs/octoacme-project-management-overview.md)
+- [Project Initiation](docs/octoacme-project-initiation.md)
+- [Project Planning](docs/octoacme-project-planning.md)
+- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
+- [Risk Management and Communication](docs/octoacme-risks-and-communication.md)
+- [Release and Deployment](docs/octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](docs/octoacme-roles-and-personas.md)
 
